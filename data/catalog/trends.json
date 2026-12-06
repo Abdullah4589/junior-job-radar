@@ -1,142 +1,142 @@
 {
   "notes": "Counts over the deduped catalog. seniority, skills, workplace, junior_friendly, and regions are extracted from each posting. top_skills and regions keep the first 20 after ties are broken by name.",
-  "postings": 1429,
-  "junior_friendly": 124,
+  "postings": 1471,
+  "junior_friendly": 125,
   "top_skills": [
     {
       "skill": "AI",
-      "count": 775
+      "count": 796
     },
     {
       "skill": "Python",
-      "count": 499
+      "count": 518
     },
     {
       "skill": "Security",
-      "count": 409
+      "count": 419
     },
     {
       "skill": "Backend",
-      "count": 352
+      "count": 360
     },
     {
       "skill": "CI/CD",
-      "count": 280
+      "count": 286
     },
     {
       "skill": "AWS",
-      "count": 266
+      "count": 274
     },
     {
       "skill": "Kubernetes",
-      "count": 238
+      "count": 245
     },
     {
       "skill": "Machine Learning",
-      "count": 235
+      "count": 241
     },
     {
       "skill": "LLM",
-      "count": 221
+      "count": 226
     },
     {
       "skill": "TypeScript",
-      "count": 215
+      "count": 222
     },
     {
       "skill": "SQL",
-      "count": 201
+      "count": 205
     },
     {
       "skill": "Full-Stack",
-      "count": 172
-    },
-    {
-      "skill": "Azure",
-      "count": 169
+      "count": 179
     },
     {
       "skill": "Frontend",
-      "count": 169
+      "count": 175
+    },
+    {
+      "skill": "Azure",
+      "count": 171
     },
     {
       "skill": "Java",
-      "count": 165
+      "count": 170
+    },
+    {
+      "skill": "DevOps",
+      "count": 160
     },
     {
       "skill": "Docker",
       "count": 159
     },
     {
-      "skill": "DevOps",
-      "count": 158
-    },
-    {
       "skill": "Terraform",
-      "count": 152
+      "count": 157
     },
     {
       "skill": "Google Cloud",
-      "count": 147
+      "count": 150
     },
     {
       "skill": "Go",
-      "count": 137
+      "count": 140
     }
   ],
   "seniority": {
     "intern": 76,
-    "junior": 48,
-    "mid": 17,
-    "senior": 453,
-    "lead": 42,
-    "staff": 80,
-    "principal": 37,
-    "manager": 58,
-    "unknown": 618
+    "junior": 49,
+    "mid": 20,
+    "senior": 466,
+    "lead": 46,
+    "staff": 81,
+    "principal": 38,
+    "manager": 59,
+    "unknown": 636
   },
   "workplace": {
-    "remote": 370,
-    "hybrid": 320,
-    "onsite": 719,
+    "remote": 378,
+    "hybrid": 333,
+    "onsite": 740,
     "unknown": 20
   },
   "regions": [
     {
       "region": "Germany",
-      "count": 311
+      "count": 323
     },
     {
       "region": "United Kingdom",
-      "count": 265
+      "count": 276
     },
     {
       "region": "France",
-      "count": 182
+      "count": 186
     },
     {
       "region": "Netherlands",
-      "count": 181
+      "count": 186
     },
     {
       "region": "Switzerland",
-      "count": 138
+      "count": 139
     },
     {
       "region": "United States",
-      "count": 80
-    },
-    {
-      "region": "Europe",
-      "count": 20
+      "count": 84
     },
     {
       "region": "Canada",
-      "count": 19
+      "count": 23
+    },
+    {
+      "region": "Europe",
+      "count": 22
     },
     {
       "region": "Latin America",
-      "count": 10
+      "count": 11
     },
     {
       "region": "EMEA",
@@ -155,6 +155,10 @@
       "count": 5
     },
     {
+      "region": "Austria",
+      "count": 4
+    },
+    {
       "region": "European Union",
       "count": 4
     },
@@ -167,20 +171,16 @@
       "count": 4
     },
     {
-      "region": "Austria",
+      "region": "Italy",
       "count": 3
     },
     {
-      "region": "Italy",
+      "region": "Poland",
       "count": 3
     },
     {
       "region": "Portugal",
       "count": 3
-    },
-    {
-      "region": "Brazil",
-      "count": 2
     }
   ]
 }
