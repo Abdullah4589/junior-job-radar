@@ -1,130 +1,130 @@
 {
   "notes": "Counts over the deduped catalog. seniority, skills, workplace, junior_friendly, and regions are extracted from each posting. top_skills and regions keep the first 20 after ties are broken by name.",
-  "postings": 1863,
-  "junior_friendly": 138,
+  "postings": 1919,
+  "junior_friendly": 143,
   "top_skills": [
     {
       "skill": "AI",
-      "count": 1013
+      "count": 1051
     },
     {
       "skill": "Python",
-      "count": 673
+      "count": 697
     },
     {
       "skill": "Security",
-      "count": 541
+      "count": 561
     },
     {
       "skill": "Backend",
-      "count": 460
+      "count": 478
     },
     {
       "skill": "CI/CD",
-      "count": 383
+      "count": 399
     },
     {
       "skill": "AWS",
-      "count": 343
+      "count": 360
     },
     {
       "skill": "Kubernetes",
-      "count": 324
+      "count": 335
     },
     {
       "skill": "Machine Learning",
-      "count": 317
+      "count": 326
     },
     {
       "skill": "LLM",
-      "count": 286
+      "count": 301
     },
     {
       "skill": "TypeScript",
-      "count": 273
+      "count": 281
     },
     {
       "skill": "SQL",
-      "count": 264
+      "count": 280
     },
     {
       "skill": "Full-Stack",
-      "count": 238
+      "count": 244
     },
     {
       "skill": "Frontend",
-      "count": 219
-    },
-    {
-      "skill": "DevOps",
-      "count": 217
+      "count": 227
     },
     {
       "skill": "Azure",
-      "count": 215
+      "count": 225
+    },
+    {
+      "skill": "DevOps",
+      "count": 224
     },
     {
       "skill": "Docker",
-      "count": 207
+      "count": 218
     },
     {
       "skill": "Java",
-      "count": 207
-    },
-    {
-      "skill": "Terraform",
-      "count": 198
-    },
-    {
-      "skill": "Google Cloud",
-      "count": 193
+      "count": 214
     },
     {
       "skill": "Go",
-      "count": 192
+      "count": 204
+    },
+    {
+      "skill": "Terraform",
+      "count": 201
+    },
+    {
+      "skill": "Google Cloud",
+      "count": 199
     }
   ],
   "seniority": {
-    "intern": 84,
-    "junior": 54,
-    "mid": 23,
-    "senior": 585,
-    "lead": 60,
+    "intern": 87,
+    "junior": 56,
+    "mid": 24,
+    "senior": 598,
+    "lead": 63,
     "staff": 113,
-    "principal": 44,
-    "manager": 78,
-    "unknown": 822
+    "principal": 47,
+    "manager": 83,
+    "unknown": 848
   },
   "workplace": {
-    "remote": 476,
-    "hybrid": 415,
-    "onsite": 945,
-    "unknown": 27
+    "remote": 484,
+    "hybrid": 434,
+    "onsite": 973,
+    "unknown": 28
   },
   "regions": [
     {
       "region": "Germany",
-      "count": 401
+      "count": 420
     },
     {
       "region": "United Kingdom",
-      "count": 332
+      "count": 336
     },
     {
       "region": "Netherlands",
-      "count": 263
+      "count": 269
     },
     {
       "region": "France",
-      "count": 237
+      "count": 247
     },
     {
       "region": "Switzerland",
-      "count": 174
+      "count": 183
     },
     {
       "region": "United States",
-      "count": 100
+      "count": 102
     },
     {
       "region": "Europe",
