@@ -1,0 +1,2188 @@
+{
+  "date": "2026-12-23",
+  "fetched_at": "2026-12-23T13:49:12Z",
+  "count": 73,
+  "attribution": [
+    {
+      "source": "remotive",
+      "name": "Remotive",
+      "url": "https://remotive.com"
+    },
+    {
+      "source": "remoteok",
+      "name": "Remote OK",
+      "url": "https://remoteok.com"
+    },
+    {
+      "source": "arbeitnow",
+      "name": "Arbeitnow",
+      "url": "https://www.arbeitnow.com"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "arbeitnow:lead-software-engineer-platform-karlsruhe-116800",
+      "source": "arbeitnow",
+      "title": "Lead Software Engineer, Platform (m/f/d)",
+      "company": "RhymeQ Technologies GmbH",
+      "location": "Karlsruhe",
+      "remote": true,
+      "tags": [
+        "software development"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T12:01:02Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/rhymeq-technologies-gmbh/lead-software-engineer-platform-karlsruhe-116800",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "lead",
+      "skills": [
+        "Python",
+        "AI",
+        "Security",
+        "Kubernetes",
+        "AWS",
+        "TypeScript"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": []
+    },
+    {
+      "id": "arbeitnow:embedded-systems-engineer-furth-263992",
+      "source": "arbeitnow",
+      "title": "Embedded Systems Engineer (m/w/d)",
+      "company": "PCB Arts GmbH",
+      "location": "Fürth",
+      "remote": false,
+      "tags": [
+        "embedded systems",
+        "firmware development"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T11:30:54Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/pcb-arts-gmbh/embedded-systems-engineer-furth-263992",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Embedded",
+        "AI",
+        "Linux",
+        "C",
+        "Python",
+        "Backend"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": []
+    },
+    {
+      "id": "arbeitnow:senior-security-engineer-berlin-120743",
+      "source": "arbeitnow",
+      "title": "Senior Security Engineer (w/m/d)",
+      "company": "Valova",
+      "location": "Berlin",
+      "remote": false,
+      "tags": [
+        "it security"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T11:00:41Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/valova/senior-security-engineer-berlin-120743",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "Security",
+        "AI",
+        "AWS",
+        "Go",
+        "TypeScript"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "Germany"
+      ]
+    },
+    {
+      "id": "arbeitnow:data-engineer-azure-databricks-data-lakehouse-zurich-448388",
+      "source": "arbeitnow",
+      "title": "Data Engineer – Azure Databricks / Data Lakehouse",
+      "company": "Coopers Group AG",
+      "location": "Zürich",
+      "remote": true,
+      "tags": [
+        "data processing",
+        "data engineer",
+        "azure"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T11:00:41Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/data-engineer-azure-databricks-data-lakehouse-zurich-448388",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Azure",
+        "Databricks",
+        "AI",
+        "Spark",
+        "Git",
+        "Python",
+        "DevOps"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "Switzerland"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-java-engineer-architektur-ki-berlin-482549",
+      "source": "arbeitnow",
+      "title": "Senior Java Engineer (m/w/d) – Architektur & KI",
+      "company": "ehotel AG",
+      "location": "Berlin",
+      "remote": false,
+      "tags": [
+        "software development",
+        "java"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T11:00:40Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/ehotel-ag/senior-java-engineer-architektur-ki-berlin-482549",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "Java",
+        "AI",
+        "CI/CD",
+        "Spring Boot",
+        "PostgreSQL",
+        "Elasticsearch",
+        "Linux",
+        "DevOps",
+        "Docker"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "Germany"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-analytics-engineer-finance-126195",
+      "source": "arbeitnow",
+      "title": "Senior Analytics Engineer - Finance",
+      "company": "mewssystems",
+      "location": "Unspecified",
+      "remote": false,
+      "tags": [
+        "operations"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T09:55:15Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/mewssystems/senior-analytics-engineer-finance-126195",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "AI",
+        "CI/CD",
+        "SQL",
+        "Python",
+        "Databricks"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": []
+    },
+    {
+      "id": "arbeitnow:quantitative-developer-pricing-python-amsterdam-367008",
+      "source": "arbeitnow",
+      "title": "Quantitative Developer | Pricing | Python",
+      "company": "Blocktech",
+      "location": "Amsterdam",
+      "remote": false,
+      "tags": [
+        "trading",
+        "python"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T09:40:14Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/blocktech/quantitative-developer-pricing-python-amsterdam-367008",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Python",
+        "Rust",
+        "C++",
+        "CI/CD",
+        "AI"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "Netherlands"
+      ]
+    },
+    {
+      "id": "arbeitnow:lead-software-engineering-utrecht-393023",
+      "source": "arbeitnow",
+      "title": "Lead Software Engineering",
+      "company": "adesso Netherlands",
+      "location": "Utrecht, Utrecht, Netherlands",
+      "remote": false,
+      "tags": [
+        "dxp"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T09:31:29Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/lead-software-engineering-utrecht-393023",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "lead",
+      "skills": [
+        "Java",
+        "Frontend",
+        "AI",
+        "Kotlin"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "Netherlands"
+      ]
+    },
+    {
+      "id": "arbeitnow:functioneel-applicatiebeheerder-backend-platform-assen-427738",
+      "source": "arbeitnow",
+      "title": "Functioneel applicatiebeheerder Backend Platform",
+      "company": "Univé",
+      "location": "Assen, Drenthe, Nederland",
+      "remote": false,
+      "tags": [
+        "it & data",
+        "backend"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T09:31:29Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/unive/functioneel-applicatiebeheerder-backend-platform-assen-427738",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Backend",
+        "Security",
+        "AI"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "Netherlands"
+      ]
+    },
+    {
+      "id": "arbeitnow:test-engineer-planung-und-disposition-bern-384952",
+      "source": "arbeitnow",
+      "title": "Test Engineer Planung und Disposition",
+      "company": "QuBit Consulting & Solutions AG",
+      "location": "Bern, Bern, Schweiz",
+      "remote": false,
+      "tags": [
+        "business & it-consulting"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T09:31:28Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/test-engineer-planung-und-disposition-bern-384952",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Kafka",
+        "iOS",
+        "Android"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "Switzerland"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-data-engineer-analyse-und-support-bern-22803",
+      "source": "arbeitnow",
+      "title": "Senior Data Engineer - Analyse und Support",
+      "company": "QuBit Consulting & Solutions AG",
+      "location": "Bern, Bern, Schweiz",
+      "remote": false,
+      "tags": [
+        "business & it-consulting"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T09:31:28Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/senior-data-engineer-analyse-und-support-bern-22803",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "Switzerland"
+      ]
+    },
+    {
+      "id": "arbeitnow:stage-machine-learning-applique-a-la-maintenance-predictive-des-equipements-satellite-toulouse-305674",
+      "source": "arbeitnow",
+      "title": "STAGE : Machine learning appliqué à la maintenance prédictive des équipements satellite",
+      "company": "HEMERIA",
+      "location": "Toulouse, Occitanie, France",
+      "remote": false,
+      "tags": [
+        "stage/alternance",
+        "machine learning",
+        "working student",
+        "internship"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T09:31:27Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/stage-machine-learning-applique-a-la-maintenance-predictive-des-equipements-satellite-toulouse-305674",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "intern",
+      "skills": [
+        "Machine Learning",
+        "Data Science",
+        "Python"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": true,
+      "regions": [
+        "France"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-mobile-qa-engineer-edinburgh-354079",
+      "source": "arbeitnow",
+      "title": "Senior Mobile QA Engineer",
+      "company": "Waracle",
+      "location": "Edinburgh, Scotland, United Kingdom",
+      "remote": false,
+      "tags": [
+        "qa"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T09:31:26Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/waracle/senior-mobile-qa-engineer-edinburgh-354079",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "QA",
+        "iOS",
+        "Android",
+        "CI/CD",
+        "Security",
+        "DevOps"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": [
+        "United Kingdom"
+      ]
+    },
+    {
+      "id": "arbeitnow:remote-senior-mobile-engineer-ios-android-germany-199303",
+      "source": "arbeitnow",
+      "title": "Senior Mobile Engineer iOS & Android (m/f/d)",
+      "company": "Hilobyaktiia",
+      "location": "Germany",
+      "remote": true,
+      "tags": [
+        "medical devices",
+        "android",
+        "ios"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T09:20:15Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-senior-mobile-engineer-ios-android-germany-199303",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "iOS",
+        "Android"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "Germany"
+      ]
+    },
+    {
+      "id": "arbeitnow:remote-senior-backend-engineer-architecture-germany-157483",
+      "source": "arbeitnow",
+      "title": "Senior Backend Engineer Architecture (m/f/d)",
+      "company": "Hilobyaktiia",
+      "location": "Germany",
+      "remote": true,
+      "tags": [
+        "medical devices",
+        "software engineering",
+        "backend"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T09:20:15Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-senior-backend-engineer-architecture-germany-157483",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "Backend",
+        "Java",
+        "QA",
+        "AI",
+        "Spring Boot",
+        "SQL",
+        "MongoDB",
+        "MySQL",
+        "PostgreSQL",
+        "AWS",
+        "Docker",
+        "Terraform",
+        "CI/CD"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "Germany"
+      ]
+    },
+    {
+      "id": "arbeitnow:fullstack-developer-nuremberg-454106",
+      "source": "arbeitnow",
+      "title": "Fullstack Developer (w/m/d)",
+      "company": "VITAS GmbH",
+      "location": "Nuremberg",
+      "remote": false,
+      "tags": [
+        "software development"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T09:01:01Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/vitas-gmbh/fullstack-developer-nuremberg-454106",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Full-Stack"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": []
+    },
+    {
+      "id": "arbeitnow:software-engineer-ii-code-context-london-215893",
+      "source": "arbeitnow",
+      "title": "Software Engineer II - Code Context",
+      "company": "Deliveroo",
+      "location": "London, England, United Kingdom",
+      "remote": false,
+      "tags": [],
+      "salary_text": null,
+      "posted_at": "2026-12-23T08:45:29Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/software-engineer-ii-code-context-london-215893",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "mid",
+      "skills": [
+        "AI"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "United Kingdom"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-net-software-engineer-aws-bern-291503",
+      "source": "arbeitnow",
+      "title": "Senior .NET Software Engineer (AWS)",
+      "company": "PROSTAFF Schweiz GmbH",
+      "location": "Bern",
+      "remote": false,
+      "tags": [
+        "software development",
+        "aws",
+        ".net"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T08:30:51Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-net-software-engineer-aws-bern-291503",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        ".NET",
+        "AWS",
+        "Backend",
+        "Security",
+        "SQL",
+        "C#",
+        "Docker",
+        "Terraform",
+        "CI/CD"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": []
+    },
+    {
+      "id": "arbeitnow:remote-machine-learning-engineer-part-time-french-english-france-154718",
+      "source": "arbeitnow",
+      "title": "Machine Learning Engineer (Part-Time | French & English)",
+      "company": "Intetics 2",
+      "location": "France",
+      "remote": true,
+      "tags": [
+        "information technology and services",
+        "machine learning"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T08:20:20Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-machine-learning-engineer-part-time-french-english-france-154718",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Machine Learning",
+        "AI",
+        "Python",
+        "PyTorch",
+        "TensorFlow",
+        "scikit-learn",
+        "LLM",
+        "MLOps"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": [
+        "France"
+      ]
+    },
+    {
+      "id": "arbeitnow:remote-data-scientist-part-time-french-english-france-496534",
+      "source": "arbeitnow",
+      "title": "Data Scientist (Part-Time | French & English)",
+      "company": "Intetics 2",
+      "location": "France",
+      "remote": true,
+      "tags": [
+        "information technology and services",
+        "data"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T08:20:20Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-scientist-part-time-french-english-france-496534",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Data Science",
+        "Machine Learning",
+        "AI",
+        "Python",
+        "R",
+        "SQL",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": [
+        "France"
+      ]
+    },
+    {
+      "id": "arbeitnow:remote-data-engineer-part-time-french-english-france-318872",
+      "source": "arbeitnow",
+      "title": "Data Engineer (Part-Time | French & English)",
+      "company": "Intetics 2",
+      "location": "France",
+      "remote": true,
+      "tags": [
+        "information technology and services",
+        "data"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T08:20:20Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-engineer-part-time-french-english-france-318872",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": [
+        "France"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-full-stack-webdeveloperin-60-100-ab-februar-2027-zurich-308002",
+      "source": "arbeitnow",
+      "title": "Senior Full-Stack Webdeveloper*in (60 - 100 %, ab Februar 2027)",
+      "company": "Tincan",
+      "location": "Zürich",
+      "remote": false,
+      "tags": [
+        "software development",
+        "full-stack"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T07:00:43Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/tincan/senior-full-stack-webdeveloperin-60-100-ab-februar-2027-zurich-308002",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "Full-Stack",
+        "JavaScript",
+        "CSS",
+        "Tailwind",
+        "Next.js",
+        "Linux",
+        "CI/CD",
+        "Backend",
+        "GraphQL",
+        "SQL",
+        "PostgreSQL",
+        "React Native"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "Switzerland"
+      ]
+    },
+    {
+      "id": "arbeitnow:backend-engineer-hamburg-328030",
+      "source": "arbeitnow",
+      "title": "Backend Engineer (m/f/d)",
+      "company": "Lyft",
+      "location": "Hamburg",
+      "remote": false,
+      "tags": [
+        "all talent team access",
+        "backend"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T06:55:16Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lyft/backend-engineer-hamburg-328030",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Backend",
+        "AI",
+        "Java",
+        "Kotlin",
+        "AWS",
+        "Docker",
+        "Git",
+        "Kafka",
+        "Elasticsearch",
+        "Spring"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": [
+        "Germany"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-software-engineer-backend-london-421578",
+      "source": "arbeitnow",
+      "title": "Senior Software Engineer - Backend",
+      "company": "Deducta",
+      "location": "London (London Bridge)",
+      "remote": false,
+      "tags": [
+        "backend"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T06:40:14Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/deducta/senior-software-engineer-backend-london-421578",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "Backend",
+        "AI",
+        ".NET",
+        "TypeScript"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": [
+        "United Kingdom"
+      ]
+    },
+    {
+      "id": "arbeitnow:data-scientist-london-145541",
+      "source": "arbeitnow",
+      "title": "Data Scientist",
+      "company": "Sensor Tower",
+      "location": "London, UK",
+      "remote": false,
+      "tags": [
+        "data science"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T06:40:14Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/sensor-tower/data-scientist-london-145541",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Backend",
+        "Machine Learning",
+        "Python",
+        "Ruby",
+        "Frontend",
+        "Data Science",
+        "AI"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": [
+        "United Kingdom"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-net-developer-luzern-319487",
+      "source": "arbeitnow",
+      "title": "Senior .NET Developer",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Luzern, Luzern, Switzerland",
+      "remote": false,
+      "tags": [
+        "software engineering",
+        ".net"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T06:31:34Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-319487",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        ".NET",
+        "Backend",
+        "Frontend",
+        "Azure",
+        "DevOps",
+        "Kubernetes",
+        "Kafka",
+        "AI"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "Switzerland"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-java-developer-performance-focused-zurich-495818",
+      "source": "arbeitnow",
+      "title": "Senior Java Developer (Performance Focused)",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Zurich, Zürich, Switzerland",
+      "remote": false,
+      "tags": [
+        "software engineering",
+        "java"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T06:31:34Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-java-developer-performance-focused-zurich-495818",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "Java",
+        "Spring",
+        "SQL",
+        "PostgreSQL",
+        "Kubernetes",
+        "CI/CD",
+        "DevOps"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "Switzerland"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-java-angular-engineer-zurich-129509",
+      "source": "arbeitnow",
+      "title": "Senior Java/Angular Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Zurich, Zürich, Switzerland",
+      "remote": false,
+      "tags": [
+        "angular",
+        "java"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T06:31:34Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-java-angular-engineer-zurich-129509",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "Java",
+        "Angular",
+        "DevOps",
+        "Security",
+        "Spring",
+        "SQL",
+        "PostgreSQL",
+        "Kotlin",
+        "Kubernetes",
+        "Docker",
+        "Git",
+        "Jenkins"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "Switzerland"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-infrastructure-engineer-bern-224572",
+      "source": "arbeitnow",
+      "title": "Senior Infrastructure Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Bern, Berne, Switzerland",
+      "remote": false,
+      "tags": [
+        "infrastructure & devops"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T06:31:34Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-infrastructure-engineer-bern-224572",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "Switzerland"
+      ]
+    },
+    {
+      "id": "arbeitnow:remote-software-test-engineer-bern-20092",
+      "source": "arbeitnow",
+      "title": "Software Test Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Remote job",
+      "remote": true,
+      "tags": [
+        "software engineering"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T06:31:34Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-20092",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Azure",
+        "DevOps"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": []
+    },
+    {
+      "id": "arbeitnow:iot-embedded-systems-engineer-bern-154802",
+      "source": "arbeitnow",
+      "title": "IoT Embedded Systems Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Bern, Berne, Switzerland",
+      "remote": false,
+      "tags": [
+        "infrastructure & devops"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T06:31:34Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-154802",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Embedded",
+        "Linux"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "Switzerland"
+      ]
+    },
+    {
+      "id": "arbeitnow:cloud-and-platform-engineer-zurich-360577",
+      "source": "arbeitnow",
+      "title": "Cloud and Platform Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Zurich, Zürich, Switzerland",
+      "remote": false,
+      "tags": [
+        "infrastructure & devops"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T06:31:34Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-360577",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "Switzerland"
+      ]
+    },
+    {
+      "id": "arbeitnow:application-engineer-software-applikationsingenieur-software-rossdorf-487419",
+      "source": "arbeitnow",
+      "title": "Application Engineer Software / Applikationsingenieur Software (m/w/d)",
+      "company": "cigus GmbH",
+      "location": "Roßdorf, Hessen, Deutschland",
+      "remote": false,
+      "tags": [
+        "entwicklung"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T06:31:30Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cigus-gmbh/application-engineer-software-applikationsingenieur-software-rossdorf-487419",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "LLM"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "Germany"
+      ]
+    },
+    {
+      "id": "arbeitnow:remote-senior-backend-engineer-go-berlin-339380",
+      "source": "arbeitnow",
+      "title": "Senior Backend Engineer (Go) (m/w/d)",
+      "company": "Recare Deutschland GmbH",
+      "location": "Remote job",
+      "remote": true,
+      "tags": [
+        "backend",
+        "go"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T03:31:45Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-backend-engineer-go-berlin-339380",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "Backend",
+        "Go",
+        "AI",
+        "PostgreSQL",
+        "DevOps",
+        "GitHub Actions",
+        "QA",
+        "C"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": []
+    },
+    {
+      "id": "arbeitnow:lead-software-engineer-f-h-puteaux-365049",
+      "source": "arbeitnow",
+      "title": "Lead Software Engineer (F/H)",
+      "company": "ILLUIN Technology",
+      "location": "Paris La Défense",
+      "remote": false,
+      "tags": [
+        "software engineering"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T00:40:15Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/illuin-technology/lead-software-engineer-f-h-puteaux-365049",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "lead",
+      "skills": [],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "France"
+      ]
+    },
+    {
+      "id": "arbeitnow:lead-applied-ai-engineer-f-h-puteaux-203843",
+      "source": "arbeitnow",
+      "title": "Lead Applied AI Engineer (F/H)",
+      "company": "ILLUIN Technology",
+      "location": "Paris La Défense",
+      "remote": false,
+      "tags": [
+        "data science"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T00:40:15Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/illuin-technology/lead-applied-ai-engineer-f-h-puteaux-203843",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "lead",
+      "skills": [
+        "AI",
+        "Machine Learning",
+        "MLOps",
+        "Data Science"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "France"
+      ]
+    },
+    {
+      "id": "arbeitnow:forward-deployed-engineer-french-speaking-paris-123003",
+      "source": "arbeitnow",
+      "title": "Forward Deployed Engineer - French Speaking",
+      "company": "Happyrobot.ai",
+      "location": "Marseille",
+      "remote": false,
+      "tags": [
+        "deployment"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T00:40:13Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/happyrobotai/forward-deployed-engineer-french-speaking-paris-123003",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "AI",
+        "Full-Stack",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "Machine Learning",
+        "LLM"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "France"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-backend-engineer-python-levallois-perret-362686",
+      "source": "arbeitnow",
+      "title": "Senior Backend Engineer - Python (x/f/m)",
+      "company": "Doctolib",
+      "location": "Paris",
+      "remote": false,
+      "tags": [
+        "backend",
+        "python"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T00:40:12Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-backend-engineer-python-levallois-perret-362686",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "Backend",
+        "Python",
+        "Java",
+        "Kotlin",
+        "Security",
+        "Ruby on Rails",
+        "TypeScript",
+        "Swift",
+        "React Native",
+        "AI",
+        "Kafka",
+        "Kubernetes",
+        "Machine Learning"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": [
+        "France"
+      ]
+    },
+    {
+      "id": "arbeitnow:platform-engineering-intern-paris-400817",
+      "source": "arbeitnow",
+      "title": "Platform Engineering Intern",
+      "company": "Outsight",
+      "location": "Paris",
+      "remote": false,
+      "tags": [
+        "platform engineering",
+        "internship"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T00:27:51Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/outsight/platform-engineering-intern-paris-400817",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "intern",
+      "skills": [],
+      "workplace": "remote",
+      "junior_friendly": true,
+      "regions": [
+        "France"
+      ]
+    },
+    {
+      "id": "arbeitnow:intrernship-software-engineer-perception-paris-391382",
+      "source": "arbeitnow",
+      "title": "Intrernship - Software Engineer Perception",
+      "company": "Outsight",
+      "location": "Paris",
+      "remote": false,
+      "tags": [
+        "perception",
+        "internship"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T00:27:51Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/outsight/intrernship-software-engineer-perception-paris-391382",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "intern",
+      "skills": [
+        "C++",
+        "Python",
+        "Docker",
+        "Kubernetes",
+        "AI",
+        "LLM",
+        "Git"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": true,
+      "regions": [
+        "France"
+      ]
+    },
+    {
+      "id": "arbeitnow:cloud-finops-engineering-intern-paris-133332",
+      "source": "arbeitnow",
+      "title": "Cloud FinOps Engineering Intern",
+      "company": "Outsight",
+      "location": "Paris",
+      "remote": false,
+      "tags": [
+        "platform engineering",
+        "internship"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T00:27:51Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/outsight/cloud-finops-engineering-intern-paris-133332",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "intern",
+      "skills": [],
+      "workplace": "remote",
+      "junior_friendly": true,
+      "regions": [
+        "France"
+      ]
+    },
+    {
+      "id": "arbeitnow:backend-engineer-execution-insights-toulouse-occitanie-300983",
+      "source": "arbeitnow",
+      "title": "Backend Engineer - Execution & Insights",
+      "company": "Loftorbital",
+      "location": "Toulouse, Occitanie",
+      "remote": false,
+      "tags": [
+        "mission platform",
+        "backend"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-23T00:27:48Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/backend-engineer-execution-insights-toulouse-occitanie-300983",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Backend"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": [
+        "France"
+      ]
+    },
+    {
+      "id": "arbeitnow:software-engineer-polyglot-rotterdam-486331",
+      "source": "arbeitnow",
+      "title": "Software Engineer - Polyglot",
+      "company": "Schubergphilis",
+      "location": "Rotterdam",
+      "remote": false,
+      "tags": [
+        "technology"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-22T21:55:19Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/software-engineer-polyglot-rotterdam-486331",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Security",
+        "Backend",
+        "Kubernetes",
+        "Go",
+        "Rust",
+        "C#",
+        ".NET"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "Netherlands"
+      ]
+    },
+    {
+      "id": "arbeitnow:kubernetes-platform-engineer-rotterdam-69751",
+      "source": "arbeitnow",
+      "title": "Kubernetes Platform Engineer",
+      "company": "Schubergphilis",
+      "location": "Rotterdam",
+      "remote": false,
+      "tags": [
+        "technology",
+        "kubernetes"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-22T21:55:19Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/kubernetes-platform-engineer-rotterdam-69751",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Kubernetes",
+        "Terraform",
+        "Security",
+        "Linux",
+        "Azure",
+        "AWS"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "Netherlands"
+      ]
+    },
+    {
+      "id": "arbeitnow:software-engineer-cloud-de-lier-194915",
+      "source": "arbeitnow",
+      "title": "Software Engineer - Cloud",
+      "company": "Priva",
+      "location": "De Lier, Zuid-Holland, Netherlands",
+      "remote": false,
+      "tags": [
+        "tech & data"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-22T21:31:33Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/priva/software-engineer-cloud-de-lier-194915",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Azure",
+        "SQL",
+        "Backend",
+        "QA",
+        ".NET"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "Netherlands"
+      ]
+    },
+    {
+      "id": "arbeitnow:embedded-test-engineer-de-lier-393520",
+      "source": "arbeitnow",
+      "title": "Embedded Test Engineer",
+      "company": "Priva",
+      "location": "De Lier, Zuid-Holland, Netherlands",
+      "remote": false,
+      "tags": [],
+      "salary_text": null,
+      "posted_at": "2026-12-22T21:31:33Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/priva/embedded-test-engineer-de-lier-393520",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Embedded",
+        "QA",
+        "Python"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": [
+        "Netherlands"
+      ]
+    },
+    {
+      "id": "arbeitnow:senior-full-stack-developer-50-100-horgen-295463",
+      "source": "arbeitnow",
+      "title": "Senior Full Stack Developer (m/w/d) 50-100%",
+      "company": "Swissprime Technologies AG",
+      "location": "Horgen",
+      "remote": false,
+      "tags": [
+        "software development",
+        "full-stack"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-22T18:00:34Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swissprime-technologies-ag/senior-full-stack-developer-50-100-horgen-295463",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "Full-Stack"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": []
+    },
+    {
+      "id": "arbeitnow:senior-software-engineer-test-zurich-16762",
+      "source": "arbeitnow",
+      "title": "Senior Software Engineer [test]",
+      "company": "Intonate",
+      "location": "Zürich HQ",
+      "remote": false,
+      "tags": [],
+      "salary_text": null,
+      "posted_at": "2026-12-22T15:40:23Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/intonate/senior-software-engineer-test-zurich-16762",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "AI",
+        "Security",
+        "Backend"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "Switzerland"
+      ]
+    },
+    {
+      "id": "remoteok:1139400",
+      "source": "remoteok",
+      "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "remote": true,
+      "tags": [],
+      "salary_text": null,
+      "posted_at": "2026-12-22T04:00:09Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "AI",
+        "Machine Learning",
+        "Security",
+        "LLM",
+        "Data Science",
+        "Python"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "United States"
+      ]
+    },
+    {
+      "id": "remoteok:1139392",
+      "source": "remoteok",
+      "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+      "company": "GitLab",
+      "location": "Europe",
+      "remote": true,
+      "tags": [
+        "go"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-22T01:20:07Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "manager",
+      "skills": [
+        "Go",
+        "Security",
+        "AI",
+        "Ruby on Rails",
+        "PostgreSQL",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "id": "remoteok:1139391",
+      "source": "remoteok",
+      "title": "Staff Software Engineer - Procurement Integrations",
+      "company": "agiloft",
+      "location": "US Only",
+      "remote": true,
+      "tags": [],
+      "salary_text": null,
+      "posted_at": "2026-12-22T01:00:07Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "staff",
+      "skills": [
+        "Backend",
+        "Security",
+        "AI",
+        "QA",
+        "Python",
+        "Java",
+        "AWS",
+        "CI/CD"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "United States"
+      ]
+    },
+    {
+      "id": "remoteok:1139382",
+      "source": "remoteok",
+      "title": "DevOps Engineer (Remote Opportunity)",
+      "company": "Mind Computing",
+      "location": "US Only",
+      "remote": true,
+      "tags": [
+        "devops"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-21T22:40:07Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "DevOps",
+        "AWS",
+        "CI/CD",
+        "Security",
+        "AI",
+        "Terraform",
+        "GitHub Actions",
+        "Docker",
+        "Kubernetes",
+        "Python",
+        "Bash",
+        "PowerShell"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "United States"
+      ]
+    },
+    {
+      "id": "remoteok:1139381",
+      "source": "remoteok",
+      "title": "AWS Developer (Remote Opportunity)",
+      "company": "Mind Computing",
+      "location": "US Only",
+      "remote": true,
+      "tags": [
+        "aws"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-21T22:20:07Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "AWS",
+        "DevOps",
+        "Terraform",
+        "Security",
+        "CI/CD",
+        "Python",
+        "Node.js",
+        "Java",
+        "Docker",
+        "Kubernetes",
+        "Machine Learning"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": [
+        "United States"
+      ]
+    },
+    {
+      "id": "remoteok:1139380",
+      "source": "remoteok",
+      "title": "Pega Developer (Remote Opportunity)",
+      "company": "Mind Computing",
+      "location": "US Only",
+      "remote": true,
+      "tags": [],
+      "salary_text": "$125,000–$135,000",
+      "posted_at": "2026-12-21T22:00:07Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Java",
+        "CI/CD",
+        "Security",
+        "Kubernetes"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "United States"
+      ]
+    },
+    {
+      "id": "remoteok:1139369",
+      "source": "remoteok",
+      "title": "Frontend Engineer",
+      "company": "Airalo",
+      "location": "UK Only",
+      "remote": true,
+      "tags": [
+        "frontend"
+      ],
+      "salary_text": "$72,400–$108,600",
+      "posted_at": "2026-12-21T17:40:07Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Frontend",
+        "Backend",
+        "JavaScript",
+        "CSS",
+        "Vue",
+        "Git",
+        "Docker",
+        "AI",
+        "AWS",
+        "Google Cloud"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "United Kingdom"
+      ]
+    },
+    {
+      "id": "remoteok:1139357",
+      "source": "remoteok",
+      "title": "Sr. Automation QA Engineer",
+      "company": "Thomson Reuters",
+      "location": "US Only",
+      "remote": true,
+      "tags": [],
+      "salary_text": null,
+      "posted_at": "2026-12-21T04:40:09Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "QA",
+        "AI",
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "Backend",
+        "Frontend",
+        "Security"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "United States"
+      ]
+    },
+    {
+      "id": "remoteok:1139350",
+      "source": "remoteok",
+      "title": "Full Stack Engineer II - Infrastructure Team (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "remote": true,
+      "tags": [
+        "full-stack"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-21T02:20:09Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "mid",
+      "skills": [
+        "Full-Stack"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "United States"
+      ]
+    },
+    {
+      "id": "remoteok:1139346",
+      "source": "remoteok",
+      "title": "Manager/Senior Manager, Forward Deployed Engineering",
+      "company": "Databricks",
+      "location": "Asia",
+      "remote": true,
+      "tags": [],
+      "salary_text": null,
+      "posted_at": "2026-12-21T01:00:10Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-forward-deployed-engineering-databricks-1139346",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "manager",
+      "skills": [
+        "Databricks",
+        "AI",
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "Security",
+        "AWS",
+        "Azure",
+        "Google Cloud"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": []
+    },
+    {
+      "id": "remoteok:1139344",
+      "source": "remoteok",
+      "title": "Sr. Machine Learning Scientist (R14403)",
+      "company": "Oportun",
+      "location": "Asia",
+      "remote": true,
+      "tags": [
+        "machine learning"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-21T00:20:07Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "Machine Learning",
+        "AI"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": []
+    },
+    {
+      "id": "remoteok:1139343",
+      "source": "remoteok",
+      "title": "Senior Manager, Software Engineering",
+      "company": "Freenome",
+      "location": "Worldwide",
+      "remote": true,
+      "tags": [],
+      "salary_text": null,
+      "posted_at": "2026-12-21T00:00:10Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "manager",
+      "skills": [
+        "Python",
+        "Kubernetes",
+        "Java",
+        "Google Cloud",
+        "Azure",
+        "Machine Learning"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": []
+    },
+    {
+      "id": "remoteok:1139306",
+      "source": "remoteok",
+      "title": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "remote": true,
+      "tags": [
+        "full-stack"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-20T04:00:08Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "Full-Stack",
+        "Kubernetes",
+        "Python",
+        "Bash",
+        "Node.js",
+        "Linux",
+        "Kafka",
+        "MongoDB",
+        "JavaScript",
+        "React",
+        "jQuery",
+        "Git",
+        "AI"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "United States"
+      ]
+    },
+    {
+      "id": "remoteok:1139298",
+      "source": "remoteok",
+      "title": "Backend Engineer III, User Safety",
+      "company": "Reddit",
+      "location": "US Only",
+      "remote": true,
+      "tags": [
+        "backend"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-20T01:20:07Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "Backend",
+        "Machine Learning",
+        "Data Science",
+        "Go",
+        "Python",
+        "Rust",
+        "Ruby",
+        "AI"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "United States"
+      ]
+    },
+    {
+      "id": "remoteok:1139294",
+      "source": "remoteok",
+      "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+      "company": "GitLab",
+      "location": "North America",
+      "remote": true,
+      "tags": [
+        "backend",
+        "python"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-20T00:00:08Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "staff",
+      "skills": [
+        "Backend",
+        "Python",
+        "AI",
+        "Security",
+        "Machine Learning",
+        "Ruby on Rails",
+        "Kubernetes",
+        "Google Cloud",
+        "AWS"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "North America",
+        "United States"
+      ]
+    },
+    {
+      "id": "remoteok:1139280",
+      "source": "remoteok",
+      "title": "Azure Cloud Engineer I",
+      "company": "Rackspace",
+      "location": "Asia",
+      "remote": true,
+      "tags": [
+        "azure"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-19T11:20:07Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Azure",
+        "Linux",
+        "PowerShell",
+        "AI"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": []
+    },
+    {
+      "id": "remoteok:1139278",
+      "source": "remoteok",
+      "title": "Principal Security Engineer – Threat Detection & Response",
+      "company": "CDW",
+      "location": "US Only",
+      "remote": true,
+      "tags": [],
+      "salary_text": null,
+      "posted_at": "2026-12-19T10:40:07Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "principal",
+      "skills": [
+        "Security",
+        "AI",
+        "Python",
+        "PowerShell"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "United States"
+      ]
+    },
+    {
+      "id": "remoteok:1139276",
+      "source": "remoteok",
+      "title": "Software Engineer III - AI SDLC Engineer (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "remote": true,
+      "tags": [],
+      "salary_text": null,
+      "posted_at": "2026-12-19T10:00:07Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "AI",
+        "Security",
+        "Backend",
+        "Kubernetes",
+        "LLM",
+        "Go",
+        "Python"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "United States"
+      ]
+    },
+    {
+      "id": "remotive:2091138",
+      "source": "remotive",
+      "title": "Senior React Full-stack Developer",
+      "company": "Lemon.io",
+      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+      "remote": true,
+      "tags": [
+        ".net",
+        "android",
+        "aws",
+        "c++",
+        "full-stack",
+        "go",
+        "ios",
+        "java",
+        "magento",
+        "node.js",
+        "php",
+        "python",
+        "react",
+        "react js",
+        "ruby/rails",
+        "scala",
+        "security",
+        "shopify",
+        "ui/ux",
+        "wordpress",
+        "blockchain",
+        "ai/ml",
+        "automation",
+        "project management",
+        "react native",
+        "rust",
+        "product management",
+        "electron",
+        "solidity",
+        "typescript",
+        "angular",
+        "site reliability",
+        "infrastructure security",
+        "next.js",
+        "infrastructure"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-18T17:17:18Z",
+      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "React",
+        "Full-Stack"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "United States",
+        "Canada",
+        "Europe",
+        "Asia Pacific",
+        "Latin America"
+      ]
+    },
+    {
+      "id": "remoteok:1139237",
+      "source": "remoteok",
+      "title": "Full Stack Engineer III - Infrastructure team (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "remote": true,
+      "tags": [
+        "full-stack"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-18T14:00:12Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "Full-Stack"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "United States"
+      ]
+    },
+    {
+      "id": "remoteok:1139236",
+      "source": "remoteok",
+      "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+      "company": "Motorola Solutions",
+      "location": "Latin America",
+      "remote": true,
+      "tags": [
+        "full-stack",
+        "angular",
+        "c#",
+        ".net"
+      ],
+      "salary_text": null,
+      "posted_at": "2026-12-18T13:40:09Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "senior",
+      "skills": [
+        "Full-Stack",
+        "C#",
+        ".NET",
+        "Angular"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "Latin America"
+      ]
+    },
+    {
+      "id": "remoteok:1139233",
+      "source": "remoteok",
+      "title": "Developer Relations Manager - WDK",
+      "company": "Tether Operations Limited",
+      "location": "UK Only",
+      "remote": true,
+      "tags": [],
+      "salary_text": null,
+      "posted_at": "2026-12-18T12:40:07Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "manager",
+      "skills": [
+        "AI",
+        "Node.js",
+        "React Native",
+        "Swift",
+        "Kotlin",
+        "JavaScript",
+        "TypeScript",
+        "Security"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "United Kingdom"
+      ]
+    },
+    {
+      "id": "remotive:2069746",
+      "source": "remotive",
+      "title": "Tech Lead Full-Stack Rails Engineer",
+      "company": "Mitre Media",
+      "location": "USA, Canada, USA timezones",
+      "remote": true,
+      "tags": [
+        "api",
+        "css",
+        "docker",
+        "elasticsearch",
+        "full-stack",
+        "html",
+        "javascript",
+        "kubernetes",
+        "postgresql",
+        "react",
+        "ror",
+        "ruby/rails",
+        "ai/ml",
+        "cad",
+        "advertising",
+        "redis",
+        "es6",
+        "web applications",
+        "mysql",
+        "nlp",
+        "fintech",
+        "micro services",
+        "github",
+        "system architecture",
+        "rails"
+      ],
+      "salary_text": "$170k - $200k",
+      "posted_at": "2026-12-14T20:34:41Z",
+      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "lead",
+      "skills": [
+        "Full-Stack",
+        "Ruby on Rails",
+        "CSS",
+        "Docker",
+        "Elasticsearch",
+        "HTML",
+        "JavaScript",
+        "Kubernetes",
+        "PostgreSQL",
+        "React",
+        "Redis",
+        "MySQL"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": [
+        "United States",
+        "Canada"
+      ]
+    },
+    {
+      "id": "remotive:2091165",
+      "source": "remotive",
+      "title": "Full-Stack Developer",
+      "company": "Fluence International, Inc.",
+      "location": "Worldwide",
+      "remote": true,
+      "tags": [
+        "admin",
+        "api",
+        "aws",
+        "backend",
+        "cloud",
+        "docker",
+        "frontend",
+        "full-stack",
+        "javascript",
+        "react",
+        "security",
+        "ui/ux",
+        "ai/ml",
+        "automation",
+        "documentation",
+        "healthcare",
+        "typescript",
+        "web applications",
+        "solid",
+        "json",
+        "serverless",
+        "next.js",
+        "github",
+        "rest",
+        "mental health",
+        "baas",
+        "datadog"
+      ],
+      "salary_text": "$3.5k–$5k/month",
+      "posted_at": "2026-11-29T18:56:57Z",
+      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Full-Stack",
+        "Security",
+        "AI",
+        "React",
+        "Next.js",
+        "AWS",
+        "LLM",
+        "Frontend",
+        "TypeScript",
+        "JavaScript",
+        "Backend",
+        "Docker"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": []
+    },
+    {
+      "id": "remotive:2091179",
+      "source": "remotive",
+      "title": "WordPress Theme & Plugin Developer",
+      "company": "Steward Web Development",
+      "location": "Americas, LATAM, Canada, USA timezones",
+      "remote": true,
+      "tags": [
+        "full-stack",
+        "wordpress",
+        "oop",
+        "themes"
+      ],
+      "salary_text": "$57K - $67K",
+      "posted_at": "2026-11-24T10:31:32Z",
+      "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
+      "fetched_at": "2026-12-23T13:49:12Z",
+      "seniority": "unknown",
+      "skills": [
+        "Full-Stack",
+        "Frontend"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "Latin America",
+        "Canada",
+        "United States"
+      ]
+    }
+  ]
+}
