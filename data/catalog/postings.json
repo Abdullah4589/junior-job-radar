@@ -297,7 +297,7 @@
         "Switzerland"
       ],
       "first_seen": "2026-11-10",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:java-fullstack-software-engineer-spring-boot-angular-bern-241500",
@@ -556,7 +556,7 @@
       "junior_friendly": false,
       "regions": [],
       "first_seen": "2026-11-10",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:security-engineer-remote-germany-464932",
@@ -790,7 +790,7 @@
         "Switzerland"
       ],
       "first_seen": "2026-11-10",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:senior-java-developer-performance-focused-zurich-267996",
@@ -817,7 +817,7 @@
         "Switzerland"
       ],
       "first_seen": "2026-11-10",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:senior-java-kotlin-fullstack-entwickler-angular-spring-boot-azure-refnr-48191-zurich-288530",
@@ -881,7 +881,7 @@
         "Switzerland"
       ],
       "first_seen": "2026-11-10",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:senior-product-analyst-data-scientist-amsterdam-147157",
@@ -1977,7 +1977,7 @@
         "Canada"
       ],
       "first_seen": "2026-11-10",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "remotive:2091134",
@@ -4106,7 +4106,7 @@
         "Switzerland"
       ],
       "first_seen": "2026-11-11",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:software-engineer-network-united-kingdom-99208",
@@ -4464,7 +4464,7 @@
         "Switzerland"
       ],
       "first_seen": "2026-11-12",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:cdi-manager-ai-engineer-paris-9th-arrondissement-of-paris-75009-paris-364011",
@@ -4966,7 +4966,7 @@
         "United Kingdom"
       ],
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-12"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:principal-ai-algorithms-engineer-defence-security-407915",
@@ -5291,7 +5291,7 @@
         "Switzerland"
       ],
       "first_seen": "2026-11-12",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:senior-kubernetes-platform-engineer-consultant-berlin-277107",
@@ -6075,7 +6075,7 @@
         "Switzerland"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:data-engineer-databricks-snowflake-zurich-290301",
@@ -6146,7 +6146,7 @@
         "France"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:fullstack-developer-java-angular-bern-376768",
@@ -6704,7 +6704,7 @@
         "United Kingdom"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:senior-engineer-machine-learning-united-kingdom-200815",
@@ -8252,7 +8252,7 @@
         "Netherlands"
       ],
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-16"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:senior-contract-c-javascript-software-engineer-browser-engine-116355",
@@ -13802,7 +13802,7 @@
         "United Kingdom"
       ],
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:staff-machine-learning-engineer-london-488152",
@@ -41574,19 +41574,19 @@
       "last_seen": "2026-12-04"
     },
     {
-      "id": "arbeitnow:staff-data-scientist-trust-safety-berlin-231608",
+      "id": "arbeitnow:staff-data-scientist-trust-safety-amsterdam-127159",
       "source": "arbeitnow",
       "title": "Staff Data Scientist, Trust & Safety",
       "company": "Vinteden",
-      "location": "Berlin",
+      "location": "Amsterdam",
       "remote": false,
       "tags": [
         "data science & analytics"
       ],
       "salary_text": null,
-      "posted_at": "2026-12-04T09:55:15Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/vinteden/staff-data-scientist-trust-safety-berlin-231608",
-      "fetched_at": "2026-12-04T14:51:07Z",
+      "posted_at": "2027-01-01T21:55:16Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/vinteden/staff-data-scientist-trust-safety-amsterdam-127159",
+      "fetched_at": "2027-01-02T13:44:14Z",
       "seniority": "staff",
       "skills": [
         "Go",
@@ -41602,10 +41602,10 @@
       "workplace": "hybrid",
       "junior_friendly": false,
       "regions": [
-        "Germany"
+        "Netherlands"
       ],
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:stage-business-developer-f-h-paris-356320",
@@ -42856,7 +42856,7 @@
         "Germany"
       ],
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:staff-robotics-software-engineer-all-genders-munich-bavaria-160304",
@@ -49191,7 +49191,7 @@
         "Netherlands"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:senior-model-developer-london-116034",
@@ -51391,7 +51391,7 @@
       "junior_friendly": false,
       "regions": [],
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-26"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:staff-fullstack-ai-engineer-paris-433696",
@@ -53172,7 +53172,7 @@
         "Netherlands"
       ],
       "first_seen": "2026-12-13",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:ai-platform-engineer-schiphol-rijk-373855",
@@ -60989,7 +60989,7 @@
         "Netherlands"
       ],
       "first_seen": "2026-12-19",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:people-tech-analytics-engineer-paris-106251",
@@ -70111,7 +70111,7 @@
         "United States"
       ],
       "first_seen": "2026-12-24",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:ai-security-engineer-london-287116",
@@ -71120,7 +71120,7 @@
       "junior_friendly": false,
       "regions": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "remoteok:1139484",
@@ -71151,7 +71151,7 @@
         "United States"
       ],
       "first_seen": "2026-12-25",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "remoteok:1139489",
@@ -71183,7 +71183,7 @@
         "United States"
       ],
       "first_seen": "2026-12-25",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "remoteok:1139508",
@@ -71216,7 +71216,7 @@
       "junior_friendly": false,
       "regions": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:ai-engineer-bochum-227251",
@@ -72131,7 +72131,7 @@
         "Germany"
       ],
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:technical-product-manager-developer-experience-product-led-growth-london-112870",
@@ -72911,7 +72911,7 @@
       "junior_friendly": false,
       "regions": [],
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "remoteok:1139531",
@@ -72936,7 +72936,7 @@
       "junior_friendly": false,
       "regions": [],
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "remoteok:1139534",
@@ -72969,7 +72969,7 @@
         "United States"
       ],
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:ai-engineer-berlin-389152",
@@ -75110,7 +75110,7 @@
         "United States"
       ],
       "first_seen": "2026-12-29",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:ai-automation-engineer-london-419782",
@@ -75918,7 +75918,7 @@
         "United States"
       ],
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:applikationsentwickler-zurich-151634",
@@ -76174,7 +76174,7 @@
         "Switzerland"
       ],
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:founding-robotics-engineer-navigation-autonomy-munich-205767",
@@ -77042,7 +77042,7 @@
         "United States"
       ],
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "remoteok:1139576",
@@ -77072,7 +77072,7 @@
         "United States"
       ],
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "remoteok:1139577",
@@ -77099,7 +77099,7 @@
       "junior_friendly": false,
       "regions": [],
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "remoteok:1139578",
@@ -77128,7 +77128,7 @@
       "junior_friendly": false,
       "regions": [],
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "remoteok:1139586",
@@ -77154,7 +77154,7 @@
       "junior_friendly": false,
       "regions": [],
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:ai-automation-engineer-darmstadt-328488",
@@ -77210,7 +77210,7 @@
         "Netherlands"
       ],
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:data-engineer-everyone-is-welcome-berlin-sgs-311340",
@@ -77389,7 +77389,7 @@
         "France"
       ],
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:graduate-site-reliability-engineer-australia-sydney-australia-28642",
@@ -77572,7 +77572,7 @@
         "Netherlands"
       ],
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:onboard-software-engineer-hyperdrive-toulouse-occitanie-122186",
@@ -77596,7 +77596,7 @@
         "France"
       ],
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:onboard-software-engineer-peripheral-services-toulouse-occitanie-226814",
@@ -77620,7 +77620,7 @@
         "France"
       ],
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:platform-engineer-open-source-cloud-infrastructure-germany-336080",
@@ -77689,7 +77689,7 @@
         "Netherlands"
       ],
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:remote-data-analytics-engineer-bonn-237718",
@@ -77860,7 +77860,7 @@
       "junior_friendly": false,
       "regions": [],
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:security-engineer-zurich-98080",
@@ -77887,7 +77887,7 @@
         "Switzerland"
       ],
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:senior-agents-platform-engineer-levallois-perret-295335",
@@ -78188,7 +78188,7 @@
         "Netherlands"
       ],
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:senior-software-engineer-exchange-london-172467",
@@ -78252,7 +78252,7 @@
       "junior_friendly": false,
       "regions": [],
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:senior-staff-machine-learning-scientist-computer-vision-london-178884",
@@ -78307,7 +78307,7 @@
         "Netherlands"
       ],
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:software-engineering-data-and-ai-engineering-it-management-consultant-2026-27-graduate-hamburg-304537",
@@ -78458,7 +78458,7 @@
         "France"
       ],
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:staff-software-engineer-tools-systems-13922",
@@ -78491,7 +78491,7 @@
       "junior_friendly": false,
       "regions": [],
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:team-lead-software-engineering-amsterdam-178025",
@@ -78513,7 +78513,7 @@
         "Netherlands"
       ],
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:technical-project-manager-software-best-netherlands-36904",
@@ -78544,7 +78544,7 @@
         "Netherlands"
       ],
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "arbeitnow:tracking-analytics-engineer-koln-278441",
@@ -78600,7 +78600,7 @@
         "United States"
       ],
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "remoteok:1139601",
@@ -78637,7 +78637,7 @@
         "United States"
       ],
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "remoteok:1139602",
@@ -78663,7 +78663,7 @@
         "United States"
       ],
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "remoteok:1139621",
@@ -78694,7 +78694,704 @@
         "United States"
       ],
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:ai-automation-engineer-paris-65324",
+      "source": "arbeitnow",
+      "title": "AI Automation Engineer",
+      "company": "Signal Processing Engineer (RF Processing & Analytics)",
+      "location": "Paris",
+      "remote": false,
+      "tags": [
+        "r&d"
+      ],
+      "salary_text": null,
+      "posted_at": "2027-01-02T00:40:22Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/ai-automation-engineer-paris-65324",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "unknown",
+      "skills": [
+        "AI",
+        "Python",
+        "TypeScript"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "France"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:ai-scientist-agentic-engineering-paris-146022",
+      "source": "arbeitnow",
+      "title": "AI Scientist - Agentic Engineering",
+      "company": "Mistral.ai",
+      "location": "Paris",
+      "remote": false,
+      "tags": [
+        "science"
+      ],
+      "salary_text": null,
+      "posted_at": "2027-01-02T06:40:15Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai-scientist-agentic-engineering-paris-146022",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "unknown",
+      "skills": [
+        "AI",
+        "Full-Stack",
+        "Machine Learning",
+        "LLM",
+        "Python",
+        "Linux"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "France"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:avaloq-developer-credit-and-it-core-banking-processes-zurich-111516",
+      "source": "arbeitnow",
+      "title": "Avaloq-Developer Credit and IT Core Banking Processes",
+      "company": "coni+partner AG",
+      "location": "Zürich",
+      "remote": false,
+      "tags": [
+        "software development"
+      ],
+      "salary_text": null,
+      "posted_at": "2027-01-02T07:30:46Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/avaloq-developer-credit-and-it-core-banking-processes-zurich-111516",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "unknown",
+      "skills": [
+        "SQL"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "Switzerland"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:cloud-engineer-bordeaux-7385",
+      "source": "arbeitnow",
+      "title": "Cloud Engineer",
+      "company": "The Exploration Company",
+      "location": "Bordeaux",
+      "remote": false,
+      "tags": [
+        "digital systems"
+      ],
+      "salary_text": null,
+      "posted_at": "2027-01-02T06:40:17Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/cloud-engineer-bordeaux-7385",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "unknown",
+      "skills": [
+        "AWS",
+        "Security",
+        "Kubernetes",
+        "Terraform",
+        "CI/CD",
+        "DevOps",
+        "Google Cloud",
+        "GitHub Actions"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": [
+        "France",
+        "United Kingdom"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:devops-core-platform-paris-97035",
+      "source": "arbeitnow",
+      "title": "DevOps, Core Platform",
+      "company": "Signal Processing Engineer (RF Processing & Analytics)",
+      "location": "Paris",
+      "remote": false,
+      "tags": [
+        "r&d",
+        "devops"
+      ],
+      "salary_text": null,
+      "posted_at": "2027-01-02T00:40:22Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/devops-core-platform-paris-97035",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "unknown",
+      "skills": [
+        "DevOps",
+        "AI",
+        "Backend",
+        "Rust",
+        "Go",
+        "Python",
+        "Java",
+        "Kubernetes"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "France"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:forward-deployed-engineer-munich-439721",
+      "source": "arbeitnow",
+      "title": "Forward Deployed Engineer (f/m/d)",
+      "company": "remberg",
+      "location": "Munich Office",
+      "remote": false,
+      "tags": [
+        "product"
+      ],
+      "salary_text": null,
+      "posted_at": "2027-01-02T09:40:12Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/remberg/forward-deployed-engineer-munich-439721",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "unknown",
+      "skills": [
+        "Security",
+        "AI",
+        "Python",
+        "TypeScript",
+        "SQL",
+        "LLM"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": [
+        "Germany"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:frontend-developer-the-hague-374461",
+      "source": "arbeitnow",
+      "title": "FrontEnd Developer",
+      "company": "Robin Radar",
+      "location": "Delft",
+      "remote": false,
+      "tags": [
+        "i&d",
+        "frontend"
+      ],
+      "salary_text": null,
+      "posted_at": "2027-01-02T00:40:24Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/robin-radar/frontend-developer-the-hague-374461",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "unknown",
+      "skills": [
+        "Frontend",
+        "Backend",
+        "React",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "Node.js",
+        "Git",
+        "CI/CD",
+        "AI",
+        "Tailwind",
+        "Linux",
+        "Security"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:machine-learning-engineer-london-494250",
+      "source": "arbeitnow",
+      "title": "Machine Learning Engineer",
+      "company": "Janestreet",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "machine learning"
+      ],
+      "salary_text": null,
+      "posted_at": "2027-01-02T06:55:17Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/machine-learning-engineer-london-494250",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "unknown",
+      "skills": [
+        "Machine Learning"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "United Kingdom"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:product-security-engineer-london-337593",
+      "source": "arbeitnow",
+      "title": "Product Security Engineer",
+      "company": "Orbital",
+      "location": "London",
+      "remote": false,
+      "tags": [],
+      "salary_text": null,
+      "posted_at": "2027-01-02T06:40:18Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/orbital/product-security-engineer-london-337593",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "unknown",
+      "skills": [
+        "Security",
+        "AI",
+        "AWS",
+        "Azure",
+        "LLM",
+        "Kubernetes"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "United Kingdom"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:remote-information-security-engineer-application-security-60610",
+      "source": "arbeitnow",
+      "title": "Information Security Engineer - Application Security",
+      "company": "Camunda",
+      "location": "Remote",
+      "remote": true,
+      "tags": [
+        "products"
+      ],
+      "salary_text": null,
+      "posted_at": "2027-01-02T06:40:14Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-information-security-engineer-application-security-60610",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "unknown",
+      "skills": [
+        "Security",
+        "AI",
+        "LLM",
+        "CI/CD",
+        "Java",
+        "Python",
+        "JavaScript",
+        "Kubernetes"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:remote-senior-software-engineer-39372",
+      "source": "arbeitnow",
+      "title": "Senior Software Engineer",
+      "company": "Hexa",
+      "location": "Remote",
+      "remote": true,
+      "tags": [
+        "filiz"
+      ],
+      "salary_text": null,
+      "posted_at": "2027-01-02T09:40:11Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/hexa/remote-senior-software-engineer-39372",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "senior",
+      "skills": [
+        "TypeScript",
+        "Next.js",
+        "NestJS",
+        "MongoDB",
+        "Redis",
+        "AWS",
+        "Backend"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:remote-staff-android-engineer-amsterdam-223056",
+      "source": "arbeitnow",
+      "title": "Staff Android Engineer",
+      "company": "DNA.inc",
+      "location": "Remote job",
+      "remote": true,
+      "tags": [
+        "android"
+      ],
+      "salary_text": null,
+      "posted_at": "2027-01-02T06:51:48Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/dnainc/remote-staff-android-engineer-amsterdam-223056",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "staff",
+      "skills": [
+        "Android",
+        "Embedded",
+        "CI/CD",
+        "QA",
+        "Backend",
+        "Kotlin",
+        "Java"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:security-engineer-paris-472743",
+      "source": "arbeitnow",
+      "title": "Security Engineer",
+      "company": "Signal Processing Engineer (RF Processing & Analytics)",
+      "location": "Paris",
+      "remote": false,
+      "tags": [
+        "operations"
+      ],
+      "salary_text": null,
+      "posted_at": "2027-01-02T00:40:22Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/security-engineer-paris-472743",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "unknown",
+      "skills": [
+        "Security",
+        "AI"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "France"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:senior-backend-engineer-berlin-138038",
+      "source": "arbeitnow",
+      "title": "(Senior) Backend Engineer (f/m/d)",
+      "company": "bunch",
+      "location": "Berlin",
+      "remote": false,
+      "tags": [
+        "backend"
+      ],
+      "salary_text": null,
+      "posted_at": "2027-01-01T18:40:11Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/bunch/senior-backend-engineer-berlin-138038",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "senior",
+      "skills": [
+        "Backend"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": [
+        "Germany"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:senior-backend-engineer-search-features-apis-sabr-munich-70359",
+      "source": "arbeitnow",
+      "title": "Senior Backend Engineer - Search Features & APIs (SABR)",
+      "company": "Constructor",
+      "location": "Remote",
+      "remote": true,
+      "tags": [
+        "backend"
+      ],
+      "salary_text": null,
+      "posted_at": "2027-01-02T06:40:24Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-backend-engineer-search-features-apis-sabr-munich-70359",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "senior",
+      "skills": [
+        "Backend",
+        "AI",
+        "Python",
+        "AWS",
+        "LLM"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:senior-cloud-engineer-i-london-336544",
+      "source": "arbeitnow",
+      "title": "Senior Cloud Engineer I",
+      "company": "Checkout.com",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "all departments"
+      ],
+      "salary_text": null,
+      "posted_at": "2027-01-02T00:40:19Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/checkoutcom/senior-cloud-engineer-i-london-336544",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "senior",
+      "skills": [
+        "AWS",
+        "Azure",
+        "Terraform",
+        "Security",
+        "Git",
+        "CI/CD",
+        "Python",
+        "Kubernetes",
+        "AI"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": [
+        "United Kingdom"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:senior-software-development-engineer-in-test-sdet-387756",
+      "source": "arbeitnow",
+      "title": "Senior Software Development Engineer in Test (SDET)",
+      "company": "capco",
+      "location": "Unspecified",
+      "remote": false,
+      "tags": [
+        "tech & engineering"
+      ],
+      "salary_text": null,
+      "posted_at": "2027-01-02T06:55:15Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-software-development-engineer-in-test-sdet-387756",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "senior",
+      "skills": [
+        "AI",
+        "CI/CD",
+        "Java",
+        "Scala",
+        "JavaScript",
+        "Jenkins",
+        "DevOps",
+        "AWS",
+        "Azure",
+        "Google Cloud"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:senior-software-engineer-frontend-focus-berlin-122443",
+      "source": "arbeitnow",
+      "title": "Senior Software Engineer (Frontend focus)",
+      "company": "Ecosia",
+      "location": "Berlin / fully remote",
+      "remote": true,
+      "tags": [
+        "frontend"
+      ],
+      "salary_text": null,
+      "posted_at": "2027-01-02T06:40:13Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosia/senior-software-engineer-frontend-focus-berlin-122443",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "senior",
+      "skills": [
+        "Frontend"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "Germany"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:senior-software-engineer-frontend-focus-parental-cover-berlin-295986",
+      "source": "arbeitnow",
+      "title": "Senior Software Engineer (Frontend focus, Parental cover)",
+      "company": "Ecosia",
+      "location": "Berlin / fully remote",
+      "remote": true,
+      "tags": [
+        "frontend"
+      ],
+      "salary_text": null,
+      "posted_at": "2027-01-02T06:40:13Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosia/senior-software-engineer-frontend-focus-parental-cover-berlin-295986",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "senior",
+      "skills": [
+        "Frontend"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "Germany"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:senior-software-engineer-onboard-services-london-342233",
+      "source": "arbeitnow",
+      "title": "Senior Software Engineer (Onboard Services)",
+      "company": "Uforce",
+      "location": "United Kingdom - London",
+      "remote": false,
+      "tags": [],
+      "salary_text": null,
+      "posted_at": "2027-01-02T00:40:20Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/uforce/senior-software-engineer-onboard-services-london-342233",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "senior",
+      "skills": [
+        "Python",
+        "Linux",
+        "Backend",
+        "QA",
+        "AI",
+        "Node.js",
+        "Security",
+        "C++",
+        "Rust",
+        "Go",
+        "Embedded"
+      ],
+      "workplace": "onsite",
+      "junior_friendly": false,
+      "regions": [
+        "United Kingdom"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:site-reliability-engineer-paris-282845",
+      "source": "arbeitnow",
+      "title": "Site Reliability Engineer",
+      "company": "Mistral.ai",
+      "location": "Paris",
+      "remote": false,
+      "tags": [
+        "engineering & infra"
+      ],
+      "salary_text": null,
+      "posted_at": "2027-01-02T06:40:15Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/site-reliability-engineer-paris-282845",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "unknown",
+      "skills": [
+        "SRE",
+        "Full-Stack",
+        "AI",
+        "Machine Learning",
+        "Kubernetes",
+        "Terraform",
+        "Security",
+        "PostgreSQL",
+        "DevOps",
+        "Linux",
+        "Python",
+        "Go",
+        "Bash"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "France",
+        "United States"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "arbeitnow:software-engineer-forward-deployed-engineering-bristol-365559",
+      "source": "arbeitnow",
+      "title": "Software Engineer: Forward Deployed Engineering",
+      "company": "Kaluza",
+      "location": "Bristol, UK",
+      "remote": false,
+      "tags": [],
+      "salary_text": null,
+      "posted_at": "2027-01-02T00:40:20Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/kaluza/software-engineer-forward-deployed-engineering-bristol-365559",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "unknown",
+      "skills": [
+        "TypeScript",
+        "AWS",
+        "Kotlin",
+        "Scala",
+        "AI",
+        "JavaScript",
+        "Python",
+        "Go",
+        "Security"
+      ],
+      "workplace": "hybrid",
+      "junior_friendly": false,
+      "regions": [
+        "United Kingdom"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "id": "remoteok:1139622",
+      "source": "remoteok",
+      "title": "Cybersecurity AI Product Engineer, Software Enterprise Products",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "remote": true,
+      "tags": [],
+      "salary_text": null,
+      "posted_at": "2026-12-31T15:00:04Z",
+      "url": "https://remoteOK.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622",
+      "fetched_at": "2027-01-02T13:44:14Z",
+      "seniority": "unknown",
+      "skills": [
+        "Security",
+        "AI"
+      ],
+      "workplace": "remote",
+      "junior_friendly": false,
+      "regions": [
+        "United States"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
     }
   ],
   "days": [
@@ -78997,6 +79694,12 @@
       "new": 51,
       "seen_again": 49,
       "collected": 100
+    },
+    {
+      "date": "2027-01-02",
+      "new": 23,
+      "seen_again": 57,
+      "collected": 80
     }
   ]
 }
